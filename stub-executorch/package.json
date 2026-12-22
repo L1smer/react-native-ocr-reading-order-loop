@@ -1,0 +1,7 @@
+{
+  "name": "react-native-executorch",
+  "version": "0.11.1",
+  "description": "Stand-in for react-native-executorch so the library's pure-JS geometry runs in Node. Only boundingBoxOfPoints is provided.",
+  "type": "module",
+  "exports": { "./cv": "./cv.js" }
+}

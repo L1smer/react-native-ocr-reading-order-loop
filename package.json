@@ -1,0 +1,17 @@
+{
+  "name": "react-native-ocr-reading-order-loop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs",
+    "apply-fix": "patch-package",
+    "undo-fix": "patch-package --reverse"
+  },
+  "dependencies": {
+    "@react-native-ocr/core": "0.11.0",
+    "react-native-executorch": "file:./stub-executorch"
+  },
+  "devDependencies": {
+    "patch-package": "^8.0.1"
+  }
+}
